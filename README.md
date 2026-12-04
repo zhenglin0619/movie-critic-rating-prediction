@@ -77,3 +77,13 @@ cp .env.example notebooks/.env
 ```
 
 Fill in `notebooks/.env` with your database connection settings. Connect to the required campus network or VPN if necessary, then run notebook 01 before notebooks 02–04.
+
+## Peer Review (Extra Credit #2)
+
+Partner: [@yfchenmlds27](https://github.com/yfchenmlds27)
+
+| Contribution | Issue | Pull Request |
+|---|---|---|
+| Received: repair garbled accented characters | [Issue #1](https://github.com/zhenglin0619/movie-critic-rating-prediction/issues/1) | [PR #2](https://github.com/zhenglin0619/movie-critic-rating-prediction/pull/2) |
+| Given: normalize mixed audience-rating scales | [Issue #1](https://github.com/yfchenmlds27/mlds422-final-project/issues/1) | [PR #2](https://github.com/yfchenmlds27/mlds422-final-project/pull/2) |
+
